@@ -89,7 +89,7 @@ install_reasonix() {
     TARGETPLATFORM="$(detect_target_platform)"
     asset_suffix="$(reasonix_asset_suffix)"
     reasonix_tarball="Reasonix-${asset_suffix}.tar.gz"
-    release_url="https://github.com/esengine/DeepSeek-Reasonix/releases/download/v${REASONIX_VERSION}/reasonix-linux-amd64.tar.gz"
+    release_url="https://github.com/esengine/DeepSeek-Reasonix/releases/download/desktop-v${REASONIX_VERSION}/Reasonix-linux-amd64.tar.gz"
     
     tmp_dir="$(mktemp -d)"
     trap 'rm -rf "$tmp_dir"' EXIT
