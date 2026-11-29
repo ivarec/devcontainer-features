@@ -94,7 +94,7 @@ install_reasonix() {
     tmp_dir="$(mktemp -d)"
     trap 'rm -rf "'"$tmp_dir"'"' EXIT
 
-    log "Downloading ${reasonix_tarball}"
+    log "Downloading ${reasonix_tarball} (${release_url})"
     curl --fail --show-error --location "${release_url}/${reasonix_tarball}" -o "${tmp_dir}/${reasonix_tarball}"
 
     log "Installing Reasonix"
