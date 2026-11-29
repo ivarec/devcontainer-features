@@ -82,14 +82,14 @@ install_reasonix() {
     local asset_suffix reasonix_tarball release_url tmp_dir
 
     if [ "${REASONIX_VERSION}" = "latest" ]; then
-        REASONIX_VERSION="1.21.3"
+        REASONIX_VERSION="1.39.11"
         log "Changed 'latest' to version ${REASONIX_VERSION}."
     fi
 
     TARGETPLATFORM="$(detect_target_platform)"
     asset_suffix="$(reasonix_asset_suffix)"
     reasonix_tarball="Reasonix-${asset_suffix}.tar.gz"
-    release_url="https://dl.reasonix.io/desktop-v${REASONIX_VERSION}"
+    release_url="https://github.com/esengine/DeepSeek-Reasonix/releases/download/v${REASONIX_VERSION}/reasonix-linux-amd64.tar.gz"
     
     tmp_dir="$(mktemp -d)"
     trap 'rm -rf "$tmp_dir"' EXIT
