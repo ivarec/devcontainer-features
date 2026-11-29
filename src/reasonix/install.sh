@@ -92,7 +92,7 @@ install_reasonix() {
     release_url="https://github.com/esengine/DeepSeek-Reasonix/releases/download/desktop-v${REASONIX_VERSION}/Reasonix-linux-amd64.tar.gz"
     
     tmp_dir="$(mktemp -d)"
-    trap 'rm -rf "$tmp_dir"' EXIT
+    trap 'rm -rf "'"$tmp_dir"'"' EXIT
 
     log "Downloading ${reasonix_tarball}"
     curl --fail --show-error --location "${release_url}/${reasonix_tarball}" -o "${tmp_dir}/${reasonix_tarball}"
